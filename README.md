@@ -1,44 +1,115 @@
 # Portfólio — Larissa França
 
-Portfólio pessoal desenvolvido com React, Vite, Tailwind CSS e React Router, com identidade visual em roxo escuro e verde escuro.
+#  Larissa França | Portfólio
 
-## Tecnologias
-- React + Vite
-- Tailwind CSS 4
-- React Router DOM
-- Context API
-- Lucide React
-- API pública do GitHub
+Portfólio pessoal desenvolvido com React, com o objetivo de apresentar minha trajetória acadêmica, habilidades e projetos na área de tecnologia.
 
-## Como executar
-1. Instale o Node.js (versão compatível com Vite).
-2. Clone ou baixe este repositório.
-3. No terminal, dentro da pasta do projeto, execute:
+Atualmente, sou estudante do 1º período de **Engenharia de Software no CEUMA** e estou desenvolvendo meus conhecimentos em programação e desenvolvimento Full Stack.
+
+O projeto faz parte da construção da minha experiência prática com React, organização de aplicações e desenvolvimento de interfaces modernas e responsivas.
+
+##  Tecnologias utilizadas
+
+- **React** – construção da interface por meio de componentes.
+- **Vite** – ferramenta de desenvolvimento e inicialização do projeto.
+- **React Router DOM** – gerenciamento das rotas e navegação entre páginas.
+- **Tailwind CSS** – estilização da aplicação.
+- **JavaScript** – lógica e interatividade.
+- **Context API** – gerenciamento global do tema da aplicação.
+- **LocalStorage** – armazenamento da preferência de tema do usuário.
+- **Fetch API** – comunicação com uma API externa.
+
+## 📁 Estrutura do projeto
+
+A aplicação foi organizada em pastas para facilitar a manutenção, a reutilização de código e o crescimento do projeto.
+
+```text
+src/
+├── components/
+│   ├── Header.jsx
+│   ├── Footer.jsx
+│   ├── Button.jsx
+│   └── Card.jsx
+│
+├── pages/
+│   ├── Home.jsx
+│   ├── Projects.jsx
+│   └── Contact.jsx
+│
+├── services/
+│   └── api.js
+│
+├── contexts/
+│   └── ThemeContext.jsx
+│
+├── hooks/
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+## Funcionalidades
+
+- Navegação entre páginas utilizando React Router DOM.
+- Layout principal compartilhado entre as páginas.
+- Componentes reutilizáveis para manter a padronização visual.
+- Estilização com Tailwind CSS.
+- Alternância entre tema claro e escuro.
+- Preferência de tema salva no LocalStorage.
+- Integração com API externa utilizando Fetch API.
+- Interface responsiva e adaptada para diferentes tamanhos de tela.
+
+## ⚙️ Como executar o projeto
+
+Para executar a aplicação localmente, siga os passos:
+
+**1. Clone o repositório**
+
+```bash
+git clone https://github.com/larissagsfrancaa/portfolio-larissa-franca.git
+```
+
+**2. Entre na pasta do projeto**
+
+```bash
+cd portfolio-larissa-franca
+```
+
+**3. Instale as dependências**
 
 ```bash
 npm install
+```
+
+**4. Inicie o servidor de desenvolvimento**
+
+```bash
 npm run dev
 ```
 
-4. Abra o endereço local mostrado no terminal.
+Depois, acesse o endereço exibido no terminal para visualizar a aplicação no navegador.
 
-## Estrutura
-- `src/components`: componentes reutilizáveis (Header, Footer, Button, Card e Layout).
-- `src/pages`: páginas da aplicação (Início, Projetos e Contato).
-- `src/services`: comunicação com APIs.
-- `src/contexts`: estado global do tema.
-- `src/hooks`: hooks personalizados.
+## Reflexão sobre a arquitetura do projeto
 
-## API
-O arquivo `src/services/api.js` consulta os repositórios públicos da conta `larissagsfrancaa` usando a API do GitHub. A seção aparece na página Projetos.
+A separação entre `pages`, `components` e `services` é importante porque ajuda a manter o código organizado e facilita o desenvolvimento conforme a aplicação cresce.
 
-## Tema
-O `ThemeContext` controla o tema claro/escuro e salva a escolha no `localStorage`.
+A pasta `pages` reúne as páginas principais da aplicação, enquanto `components` armazena elementos reutilizáveis, como botões, cartões, cabeçalho e rodapé. Dessa forma, é possível utilizar os mesmos componentes em diferentes partes do projeto sem precisar escrever o mesmo código várias vezes.
 
-## Reflexão
-Separar páginas, componentes reutilizáveis e serviços de API torna o projeto mais organizado e fácil de manter. As páginas cuidam da composição de cada tela, enquanto os componentes podem ser reaproveitados em diferentes partes da aplicação. Já os serviços concentram a comunicação com fontes externas, evitando espalhar chamadas de API pela interface. Essa divisão facilita testes, manutenção, colaboração e crescimento do projeto.
+Já a pasta `services` concentra a lógica responsável pela comunicação com APIs externas. Isso evita misturar as chamadas de dados com a estrutura visual das páginas, deixando o código mais organizado e fácil de manter.
 
-## Personalizações pendentes
-- Atualizar e-mail e links de redes profissionais na página Contato.
-- Adicionar projetos reais e suas descrições.
-- Revisar o conteúdo antes da publicação.
+Essa divisão também facilita a identificação de erros, a manutenção e a implementação de novas funcionalidades. Por isso, considero a organização da arquitetura uma parte fundamental no desenvolvimento de aplicações React.
+
+## Objetivo do projeto
+
+Este portfólio está sendo desenvolvido como parte da minha jornada acadêmica em Engenharia de Software, colocando em prática os conhecimentos adquiridos durante os estudos.
+
+A proposta é evoluir o projeto gradualmente, adicionando novas funcionalidades e aprimorando minhas habilidades em desenvolvimento web.
+
+---
+
+**Desenvolvido por Larissa França**
+
+GitHub: [@larissagsfrancaa](https://github.com/larissagsfrancaa)
+
+
